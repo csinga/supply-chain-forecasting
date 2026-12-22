@@ -1,0 +1,22 @@
+{
+  "A": {
+    "method": "seasonal",
+    "folds": 22,
+    "validation_mae": 2.64,
+    "test_forecast": 62,
+    "test_actual": 65,
+    "next_lead_time": 40,
+    "buffer": 5,
+    "reorder_point": 45
+  },
+  "B": {
+    "method": "smoothing",
+    "folds": 22,
+    "validation_mae": 2.51,
+    "test_forecast": 55.04,
+    "test_actual": 58,
+    "next_lead_time": 57.75,
+    "buffer": 5.09,
+    "reorder_point": 63
+  }
+}
